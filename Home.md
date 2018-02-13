@@ -24,6 +24,9 @@ En este apartado se detalla la organización de las tablas que constituyen la ba
 
 ![](https://github.com/franrs6/Prueba1/blob/master/Modelo_Entidad_Relaci%C3%B3n.PNG)
 
+La tabla ....
+
+![](https://github.com/franrs6/Prueba1/blob/master/tabla1.PNG)
 
 
 
