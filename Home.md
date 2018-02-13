@@ -1,5 +1,7 @@
 Welcome to the Listener wiki!
 
+## Ejecución de Listener
+
 A continuación se detallan los pasos para el uso del listener.
 
 Aunque no es obligatorio pero si recomendable en el siguiente enlace se explica como se puede instalar el path de python para su posterior ejecución en cmd.
@@ -15,3 +17,26 @@ El siguiente paso es seleccionar el directorio donde se encuentra el script, en 
 Por último, podemos ejecutar el script con python codigo.py y ya comenzará a funcionar el listener.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/Capture2.PNG)
+
+## Almacenamiento de datos
+
+En este apartado se detalla la organización de las tablas que constituyen la base de datos. Partiendo del diagrama de entidad-relación descrito anteriormente.
+
+![](https://github.com/franrs6/Prueba1/blob/master/Modelo_Entidad_Relaci%C3%B3n.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
