@@ -26,7 +26,7 @@ En este apartado se detalla la organización de las tablas que constituyen la ba
 
 La principal tabla es DB_Tweet_info, que contiene la mayoría de la información extraída de twitter. La clave primaría de la tabla es el id_tweet que es único para cada tweet y es generado por twitter.
 
-![](https://github.com/franrs6/Prueba1/blob/master/tabla1.PNG)
+![](https://github.com/franrs6/Prueba1/blob/master/tweet_info.PNG)
 
 
 
