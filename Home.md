@@ -24,11 +24,11 @@ En este apartado se detalla la organización de las tablas que constituyen la ba
 
 ![](https://github.com/franrs6/Prueba1/blob/master/Modelo_Entidad_Relaci%C3%B3n.PNG)
 
-La principal tabla es **DB_Tweet_info**, que contiene la mayoría de la información extraída de twitter. La clave primaría de la tabla es el id_tweet que es único para cada tweet y es generado por twitter.
+La principal tabla es **DB_Tweet_info**, que contiene la mayoría de la información extraída de twitter. La clave primaría de la tabla es id_tweet que es único para cada tweet y es generado por twitter.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_info.PNG)
 
-La tabla **DB_Usuario** está relacionada con la descrita anteriormente, esta tabla contiene información de cada uno de los usuarios que interactúan con los tweets de interés el almacenamiento de información que se almacena de estos usuarios es la siguiente. La clave primaría de esta tabla es el id_usuario que para cada usuario es único y es creado por twitter.
+La tabla **DB_Usuario** está relacionada con la descrita anteriormente, esta tabla contiene información de cada uno de los usuarios que interactúan con los tweets de interés el almacenamiento de información que se almacena de estos usuarios es la siguiente. La clave primaría de esta tabla es id_usuario que para cada usuario es único y es creado por twitter.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/usuario.PNG)
 
