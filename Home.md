@@ -28,17 +28,31 @@ La principal tabla es **DB_Tweet_info**, que contiene la mayoría de la informac
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_info.PNG)
 
+
+
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_username.PNG)
+
+
 
 ![](https://github.com/franrs6/Prueba1/blob/master/usuario.PNG)
 
+
+
 ![](https://github.com/franrs6/Prueba1/blob/master/categoria.PNG)
+
+
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_keyword.PNG)
 
+
+
 ![](https://github.com/franrs6/Prueba1/blob/master/keyword.PNG)
 
+
+
 ![](https://github.com/franrs6/Prueba1/blob/master/topico.PNG)
+
+
 
 
 
