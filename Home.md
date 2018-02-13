@@ -44,11 +44,11 @@ Por otro lado, la tabla **DB_tweet_info** trae información por una keyword prev
 
 ![](https://github.com/franrs6/Prueba1/blob/master/keyword.PNG)
 
-
+La relación entre estas dos tablas anteriores se efectúa mediante la tabla **DB_tweet_keyword**, que contiene el identificador de las dos tablas anteriores Id_keyword e Id_tweet.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_keyword.PNG)
 
-
+Por último, la tabla **DB_tópico** contiene el id_keyword y el tópico de cada keyword. Esta tabla es creada por el usuario y admite las casuísticas de que una keyword contenga mas de un tópico y que un tópico este en más de una keyword.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/topico.PNG)
 
