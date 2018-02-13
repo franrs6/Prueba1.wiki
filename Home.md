@@ -36,6 +36,7 @@ Las dos tablas anteriores son relacionadas por la tabla **DB_tweet_username** qu
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_username.PNG)
 
+Cada usuario se encuentra dentro de una categoría, esta información se recoge en la tabla **DB_categoría**. La clave primaría de esta tabla es ID_usuario y almacena el nombre del usuario y la categoría del usuario o community (político, futbolísta, influencer). En esta tabla se da la casuística de que un usuario puede tener diferentes categorías o community. Ejemplo: Mariano Rajoy (Político, Influencer).
 
 ![](https://github.com/franrs6/Prueba1/blob/master/categoria.PNG)
 
