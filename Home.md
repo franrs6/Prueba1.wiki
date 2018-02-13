@@ -12,7 +12,7 @@ Una vez que se tiene el código del listener (codigo.py), la forma de operar ser
 
 ![](https://github.com/franrs6/Prueba1/blob/master/Capture.PNG)
 
-El siguiente paso es seleccionar el directorio donde se encuentra el script, en mi caso el escritorio por lo que ejecutamos cd desktop.
+El siguiente paso es seleccionar el directorio donde se encuentra el script, en mi caso el escritorio, por lo que ejecutamos "cd desktop".
 
 Por último, podemos ejecutar el script con python codigo.py y ya comenzará a funcionar el listener.
 
