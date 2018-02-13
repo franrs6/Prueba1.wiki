@@ -52,7 +52,7 @@ Por último, la tabla **DB_tópico** contiene el id_keyword y el tópico de cada
 
 ![](https://github.com/franrs6/Prueba1/blob/master/topico.PNG)
 
-**NOTA**: En el diagrama entidad - relación se aprecian las relaciones que existen entre cada una de las tablas.
+**NOTA**: En el diagrama entidad - relación se aprecian las relaciones existentes entre cada una de las tablas.
 
 
 
