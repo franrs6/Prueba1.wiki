@@ -40,7 +40,7 @@ Cada usuario se encuentra dentro de una categoría, esta información se recoge 
 
 ![](https://github.com/franrs6/Prueba1/blob/master/categoria.PNG)
 
-Por otro lado, la tabla **DB_tweet_info** trae información por una keyword previamente trackeada. Por lo tanto, esta tabla está relacionada con la tabla **DB_keyword**. Esta tabla almacenada el id_keyword que es la clave primaría y única que es creada por el usuario, además almacena el keyword y el tópico.
+Por otro lado, la tabla **DB_tweet_info** trae información por un keyword previamente trackeada. Por lo tanto, esta tabla está relacionada con la tabla **DB_keyword**. Esta tabla almacenada el id_keyword que es la clave primaría y única que es creada por el usuario, además almacena el keyword y el tópico.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/keyword.PNG)
 
@@ -48,7 +48,7 @@ La relación entre estas dos tablas anteriores se efectúa mediante la tabla **D
 
 ![](https://github.com/franrs6/Prueba1/blob/master/tweet_keyword.PNG)
 
-Por último, la tabla **DB_tópico** contiene el id_keyword y el tópico de cada keyword. Esta tabla es creada por el usuario y admite las casuísticas de que una keyword contenga mas de un tópico y que un tópico este en más de una keyword.
+Por último, la tabla **DB_tópico** contiene el id_keyword y el tópico de cada keyword. Esta tabla es creada por el usuario y admite las casuísticas de que un keyword contenga mas de un tópico y que un tópico este en más de un keyword.
 
 ![](https://github.com/franrs6/Prueba1/blob/master/topico.PNG)
 
